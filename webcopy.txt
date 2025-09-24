@@ -1,0 +1,189 @@
+
+#HERO section
+
+H1 : 🎬 Des vidéos qui captent l’attention… et génèrent des ventes
+Sous-titre : Nous combinons la vitesse de l’IA avec l’œil d’un vrai créatif. Résultat : des vidéos courtes, belles et efficaces, taillées pour vos réseaux.
+CTA principal : Créer ma vidéo maintenant
+CTA secondaire : Voir les offres
+
+#problem section
+
+Vous dirigez une PME, une boutique en ligne ou une marque beauté.
+Et vous le voyez tous les jours :
+
+Les vidéos “basiques” ne retiennent plus personne.
+
+Produire du bon contenu prend du temps… et coûte cher.
+
+Sans visuels percutants, vos campagnes s’essoufflent.
+
+Vous n’avez pas besoin de plus de vidéos. Vous avez besoin de meilleures vidéos.
+
+#solution section
+
+L’IA accélère. Nos créatifs affinent, rythment, ajoutent l’émotion.
+Ensemble, on livre des vidéos qui se regardent jusqu’au bout et qui donnent envie de cliquer.
+
+Ce que vous gagnez :
+
+Délais rapides : quelques jours, pas des semaines.
+
+Prix clairs et accessibles.
+
+Un rendu propre, moderne, “scroll-stopper”.
+
+Formats prêts pour Facebook, Instagram, TikTok, Google.
+
+Zéro friction : vous commandez → nous livrons.
+
+Micro-CTA : Démarrer mon projet
+
+#Comment ça marche section (le plan en 3 étapes)
+
+Brief express — Vous nous dites l’objectif et la cible (10 minutes).
+
+Création — Script, montage, musique libre de droits, déclinaisons format.
+
+Livraison & ajustements — On peaufine jusqu’à ce que ce soit vraiment vous.
+
+Simple. Rapide. Mesurable.
+
+#Pourquoi ça marche section
+
+Parce qu’on ne s’arrête pas au “généré par IA”.
+Chaque vidéo est finie par un humain : choix du rythme, accents émotionnels, transitions qui donnent du mouvement.
+C’est la rencontre innovation + savoir-faire.
+
+#Offres & tarifs (CHF) section
+
+Offre	Détails inclus	Prix
+Starter	1 vidéo courte (≤ 30 s), musique libre de droits, format vertical	190.–
+Pro ⭐ Recommandé	3 vidéos (≤ 45 s), musique + texte animé, formats multi-réseaux	490.–
+Premium	5 vidéos (≤ 60 s), personnalisation avancée, déclinaisons multi-plateformes	890.–
+
+CTA : Choisir mon pack
+
+Astuce conversion : sous le tableau, ajoute “Paiement sécurisé · Facture Suisse · Remise multi-mois sur demande”.
+
+#Preuves & résultats section
+
+“On a doublé le CTR de nos pubs Facebook en deux semaines.” — Sophie, e-commerce beauté
+“Rapide, pro et abordable. Enfin une solution pensée pour les PME.” — Marc, fondateur
+
+Garantie & sérénité
+
+✅ Satisfaction garantie : ajustements inclus si ça ne colle pas à votre image.
+
+✅ Sans engagement : testez avec 1 vidéo, mesurez l’impact.
+
+CTA : Commander sans risque
+
+# UGC IA section
+
+h2 :  UGC IA — “de vrais clients”, sans tourner une seule scène
+
+Les contenus UGC dominent les réseaux car ils ressemblent à des avis authentiques.
+Nous créons des UGC pilotés par IA qui parlent comme votre audience :
+
+Avatars réalistes qui présentent votre produit comme un vrai utilisateur
+
+Scripts adaptés à votre marché (ton, objections, argumentaires)
+
+Montage au format créateur (TikTok / Reels)
+
+Variantes rapides : langues, angles, hooks, formats — parfait pour l’A/B testing
+
+Vos avantages :
+Aucun influenceur à gérer. Aucun tournage.
+Des vidéos crédibles, prêtes à publier, qui inspirent confiance et poussent à l’achat.
+
+CTA : Obtenir un UGC IA pour mon produit
+
+# FAQ (SEO + réassurance) section
+
+Combien de temps pour livrer ? 3 à 7 jours selon l’offre.
+Peut-on ajouter notre charte graphique ? Oui, police, couleurs, ton, exemples.
+Avez-vous des droits musicaux ? Oui, musiques 100 % libres de droits commerciales.
+Et si la vidéo ne nous convient pas ? On ajuste jusqu’à correspondre au brief initial.
+
+#call to action section
+
+Pas besoin d’une équipe de tournage ni d’un budget colossal.
+Avec nous, vous obtenez :
+
+Des vidéos modernes et mémorables
+
+Une exécution rapide et abordable
+
+Le bon dosage IA + créativité humaine
+
+CTA final (fort) : Donnez de la puissance à vos campagnes dès aujourd’hui
+
+
+#meta SEO
+
+Mot-clé principal (page FR) : vidéos marketing IA Genève
+Secondaires : vidéos UGC IA, agence vidéo réseaux sociaux, création de vidéos pour PME, vidéos TikTok/Reels Suisse, vidéos publicitaires courtes.
+
+Title (≤ 60 car.)
+Vidéos marketing IA à Genève – Rapides, belles et efficaces
+
+Meta description (≤ 155 car.)
+Des vidéos courtes qui convertissent. IA + créatifs humains, délais rapides, prix clairs. UGC IA, formats TikTok/Instagram. Demandez un devis.
+
+H1/H2 map
+
+H1 : Des vidéos qui captent l’attention… et génèrent des ventes
+
+Données structurées (JSON-LD Service + Offer) – résumé
+
+Organization (name, locale “CH”, areaServed “CH”),
+
+Service (name “Production de vidéos marketing IA”),
+
+Offers (Starter/Pro/Premium en CHF),
+
+AggregateRating (optionnel si avis vérifiés).
+
+Liens internes
+
+/contact (ancre “Demander un devis vidéo”)
+
+/portfolio (si vous avez des exemples)
+
+/blog (guides : “Hooks TikTok qui convertissent”, “Formats vidéo par objectif”).
+
+Micro-copies CTA
+
+“Créez ma vidéo maintenant”
+
+“Voir les offres”
+
+“Commander sans risque”
+
+“Obtenir un UGC IA pour mon produit”
+
+4) Variante courte pour encarts/pub (ads & sections)
+
+Hook 1
+“Votre pub scrolle dans le vide ? On fabrique des vidéos qui font appuyer sur Acheter.”
+
+Hook 2
+“IA pour la vitesse. Humains pour l’émotion. Résultat : des vidéos qui performent.”
+
+Hook 3
+“3 vidéos en 7 jours. Prêtes pour TikTok, Reels et YouTube Shorts.”
+
+5) Formulaire conseillé (conversion)
+
+Nom / Email / Société (optionnel)
+
+Objectif (Ventes | Trafic | Lancement | UGC)
+
+Offre souhaitée (Starter/Pro/Premium)
+
+Lien produit / site
+
+Deadline + Budget indicatif
+
+Case : “Recevoir 3 hooks gratuits adaptés à ma cible”
